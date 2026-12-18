@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "index": 0,
+  "levels": [
+    {
+      "id": "mxrgdycm-0w80uwu2eqam",
+      "name": "Двор и мастерская",
+      "file": "levels/01.json"
+    },
+    {
+      "id": "mxrgdycm-cy48e4f90nj",
+      "name": "Сторожевая башня",
+      "file": "levels/02.json"
+    }
+  ]
+}
